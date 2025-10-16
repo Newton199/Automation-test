@@ -1,4 +1,4 @@
-# Automation Testing Solutions - Q5, Q6, Q7 & Bonus
+# Automation Testing Solutions - Q5, Q6, Q7 & Bonus Question
 
 This repository contains comprehensive solutions for automation testing questions covering Selenium WebDriver, Pytest, API testing, and automation framework design.
 
