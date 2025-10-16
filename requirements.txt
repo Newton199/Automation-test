@@ -1,0 +1,39 @@
+# Core Testing Frameworks
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+pytest-html==4.1.1
+pytest-xdist==3.5.0
+pytest-timeout==2.2.0
+pytest-mock==3.12.0
+
+# Selenium and Web Automation
+selenium==4.16.0
+webdriver-manager==4.0.1
+playwright==1.40.0
+pytest-selenium==4.0.1
+
+# API Testing
+requests==2.31.0
+requests-mock==1.11.0
+responses==0.24.1
+
+# Django Testing
+factory-boy==3.3.0
+faker==21.0.0
+django==4.2.8
+djangorestframework==3.14.0
+
+# Reporting
+allure-pytest==2.13.2
+pytest-json-report==1.5.0
+
+# Code Quality
+coverage==7.3.3
+pylint==3.0.3
+flake8==6.1.0
+black==23.12.1
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
